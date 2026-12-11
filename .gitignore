@@ -10,3 +10,5 @@ __pycache__/
 data/.bench-checkpoint*
 data/raw-responses/
 renders/_tmp/
+
+.vercel
