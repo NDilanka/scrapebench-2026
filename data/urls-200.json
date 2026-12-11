@@ -1,0 +1,1614 @@
+{
+  "dataset": "scrapebench-2026-hostile-urls",
+  "version": "1.0.0",
+  "description": "200 real public URLs in five hostile-web categories, 40 each, used by ScrapeBench 2026.",
+  "categories": [
+    "cloudflare_waf",
+    "react_spa",
+    "saas_pricing",
+    "interactive_docs",
+    "antibot_directories"
+  ],
+  "items": [
+    {
+      "id": "url-001",
+      "url": "https://www.g2.com/",
+      "domain": "g2.com",
+      "category": "cloudflare_waf",
+      "title": "G2 software review marketplace",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-002",
+      "url": "https://www.indeed.com/",
+      "domain": "indeed.com",
+      "category": "cloudflare_waf",
+      "title": "Indeed job search",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-003",
+      "url": "https://www.udemy.com/",
+      "domain": "udemy.com",
+      "category": "cloudflare_waf",
+      "title": "Udemy course catalog",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-004",
+      "url": "https://www.coinbase.com/",
+      "domain": "coinbase.com",
+      "category": "cloudflare_waf",
+      "title": "Coinbase crypto exchange home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-005",
+      "url": "https://crypto.com/",
+      "domain": "crypto.com",
+      "category": "cloudflare_waf",
+      "title": "Crypto.com home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-006",
+      "url": "https://openai.com/",
+      "domain": "openai.com",
+      "category": "cloudflare_waf",
+      "title": "OpenAI home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-007",
+      "url": "https://www.perplexity.ai/",
+      "domain": "perplexity.ai",
+      "category": "cloudflare_waf",
+      "title": "Perplexity answer engine",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-008",
+      "url": "https://www.anthropic.com/",
+      "domain": "anthropic.com",
+      "category": "cloudflare_waf",
+      "title": "Anthropic home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-009",
+      "url": "https://replit.com/",
+      "domain": "replit.com",
+      "category": "cloudflare_waf",
+      "title": "Replit cloud IDE",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-010",
+      "url": "https://www.notion.so/",
+      "domain": "notion.so",
+      "category": "cloudflare_waf",
+      "title": "Notion workspace home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-011",
+      "url": "https://render.com/",
+      "domain": "render.com",
+      "category": "cloudflare_waf",
+      "title": "Render cloud hosting home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-012",
+      "url": "https://gitlab.com/",
+      "domain": "gitlab.com",
+      "category": "cloudflare_waf",
+      "title": "GitLab DevSecOps platform",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-013",
+      "url": "https://www.namecheap.com/",
+      "domain": "namecheap.com",
+      "category": "cloudflare_waf",
+      "title": "Namecheap domains",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-014",
+      "url": "https://substack.com/",
+      "domain": "substack.com",
+      "category": "cloudflare_waf",
+      "title": "Substack publishing home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-015",
+      "url": "https://gumroad.com/",
+      "domain": "gumroad.com",
+      "category": "cloudflare_waf",
+      "title": "Gumroad creator store",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-016",
+      "url": "https://www.patreon.com/",
+      "domain": "patreon.com",
+      "category": "cloudflare_waf",
+      "title": "Patreon creator home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-017",
+      "url": "https://www.ziprecruiter.com/",
+      "domain": "ziprecruiter.com",
+      "category": "cloudflare_waf",
+      "title": "ZipRecruiter job search",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-018",
+      "url": "https://www.quora.com/",
+      "domain": "quora.com",
+      "category": "cloudflare_waf",
+      "title": "Quora Q and A home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-019",
+      "url": "https://www.canva.com/",
+      "domain": "canva.com",
+      "category": "cloudflare_waf",
+      "title": "Canva design home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-020",
+      "url": "https://www.shopify.com/",
+      "domain": "shopify.com",
+      "category": "cloudflare_waf",
+      "title": "Shopify commerce home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-021",
+      "url": "https://www.hubspot.com/",
+      "domain": "hubspot.com",
+      "category": "cloudflare_waf",
+      "title": "HubSpot CRM home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-022",
+      "url": "https://monday.com/",
+      "domain": "monday.com",
+      "category": "cloudflare_waf",
+      "title": "monday.com work management home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-023",
+      "url": "https://www.zendesk.com/",
+      "domain": "zendesk.com",
+      "category": "cloudflare_waf",
+      "title": "Zendesk support home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-024",
+      "url": "https://www.digitalocean.com/",
+      "domain": "digitalocean.com",
+      "category": "cloudflare_waf",
+      "title": "DigitalOcean cloud home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-025",
+      "url": "https://www.deepl.com/",
+      "domain": "deepl.com",
+      "category": "cloudflare_waf",
+      "title": "DeepL translator home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-026",
+      "url": "https://www.discord.com/",
+      "domain": "discord.com",
+      "category": "cloudflare_waf",
+      "title": "Discord chat home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-027",
+      "url": "https://www.cloudflare.com/",
+      "domain": "cloudflare.com",
+      "category": "cloudflare_waf",
+      "title": "Cloudflare home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-028",
+      "url": "https://www.npmjs.com/",
+      "domain": "npmjs.com",
+      "category": "cloudflare_waf",
+      "title": "npm package registry home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-029",
+      "url": "https://www.wix.com/",
+      "domain": "wix.com",
+      "category": "cloudflare_waf",
+      "title": "Wix website builder",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-030",
+      "url": "https://www.webflow.com/",
+      "domain": "webflow.com",
+      "category": "cloudflare_waf",
+      "title": "Webflow site builder",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-031",
+      "url": "https://www.vimeo.com/",
+      "domain": "vimeo.com",
+      "category": "cloudflare_waf",
+      "title": "Vimeo video home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-032",
+      "url": "https://www.fandom.com/",
+      "domain": "fandom.com",
+      "category": "cloudflare_waf",
+      "title": "Fandom wiki home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-033",
+      "url": "https://www.thingiverse.com/",
+      "domain": "thingiverse.com",
+      "category": "cloudflare_waf",
+      "title": "Thingiverse 3D model library",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-034",
+      "url": "https://www.nexusmods.com/",
+      "domain": "nexusmods.com",
+      "category": "cloudflare_waf",
+      "title": "Nexus Mods home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-035",
+      "url": "https://www.doordash.com/",
+      "domain": "doordash.com",
+      "category": "cloudflare_waf",
+      "title": "DoorDash home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-036",
+      "url": "https://medium.com/",
+      "domain": "medium.com",
+      "category": "cloudflare_waf",
+      "title": "Medium home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-037",
+      "url": "https://www.coingecko.com/",
+      "domain": "coingecko.com",
+      "category": "cloudflare_waf",
+      "title": "CoinGecko crypto data",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-038",
+      "url": "https://etherscan.io/",
+      "domain": "etherscan.io",
+      "category": "cloudflare_waf",
+      "title": "Etherscan block explorer",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-039",
+      "url": "https://www.kucoin.com/",
+      "domain": "kucoin.com",
+      "category": "cloudflare_waf",
+      "title": "KuCoin exchange home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-040",
+      "url": "https://www.okx.com/",
+      "domain": "okx.com",
+      "category": "cloudflare_waf",
+      "title": "OKX exchange home",
+      "expectedChallenge": "Cloudflare Turnstile / WAF challenge page"
+    },
+    {
+      "id": "url-041",
+      "url": "https://excalidraw.com/",
+      "domain": "excalidraw.com",
+      "category": "react_spa",
+      "title": "Excalidraw whiteboard app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-042",
+      "url": "https://tldraw.com/",
+      "domain": "tldraw.com",
+      "category": "react_spa",
+      "title": "tldraw canvas app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-043",
+      "url": "https://linear.app/",
+      "domain": "linear.app",
+      "category": "react_spa",
+      "title": "Linear issue tracker app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-044",
+      "url": "https://www.asana.com/",
+      "domain": "asana.com",
+      "category": "react_spa",
+      "title": "Asana work management app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-045",
+      "url": "https://clickup.com/",
+      "domain": "clickup.com",
+      "category": "react_spa",
+      "title": "ClickUp work app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-046",
+      "url": "https://www.airtable.com/",
+      "domain": "airtable.com",
+      "category": "react_spa",
+      "title": "Airtable base app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-047",
+      "url": "https://app.netlify.com/",
+      "domain": "app.netlify.com",
+      "category": "react_spa",
+      "title": "Netlify dashboard login",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-048",
+      "url": "https://codesandbox.io/",
+      "domain": "codesandbox.io",
+      "category": "react_spa",
+      "title": "CodeSandbox web IDE",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-049",
+      "url": "https://www.loom.com/",
+      "domain": "loom.com",
+      "category": "react_spa",
+      "title": "Loom video app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-050",
+      "url": "https://www.twitch.tv/",
+      "domain": "twitch.tv",
+      "category": "react_spa",
+      "title": "Twitch live streams",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-051",
+      "url": "https://www.robinhood.com/",
+      "domain": "robinhood.com",
+      "category": "react_spa",
+      "title": "Robinhood trading app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-052",
+      "url": "https://www.kraken.com/",
+      "domain": "kraken.com",
+      "category": "react_spa",
+      "title": "Kraken crypto exchange",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-053",
+      "url": "https://vercel.com/",
+      "domain": "vercel.com",
+      "category": "react_spa",
+      "title": "Vercel platform home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-054",
+      "url": "https://raycast.com/",
+      "domain": "raycast.com",
+      "category": "react_spa",
+      "title": "Raycast launcher home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-055",
+      "url": "https://cursor.com/",
+      "domain": "cursor.com",
+      "category": "react_spa",
+      "title": "Cursor AI editor home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-056",
+      "url": "https://soundcloud.com/",
+      "domain": "soundcloud.com",
+      "category": "react_spa",
+      "title": "SoundCloud web player",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-057",
+      "url": "https://bsky.app/",
+      "domain": "bsky.app",
+      "category": "react_spa",
+      "title": "Bluesky social web app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-058",
+      "url": "https://neon.tech/",
+      "domain": "neon.tech",
+      "category": "react_spa",
+      "title": "Neon serverless Postgres home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-059",
+      "url": "https://www.warp.dev/",
+      "domain": "warp.dev",
+      "category": "react_spa",
+      "title": "Warp terminal home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-060",
+      "url": "https://www.intercom.com/",
+      "domain": "intercom.com",
+      "category": "react_spa",
+      "title": "Intercom customer messaging home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-061",
+      "url": "https://www.wise.com/",
+      "domain": "wise.com",
+      "category": "react_spa",
+      "title": "Wise money transfer home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-062",
+      "url": "https://www.uber.com/",
+      "domain": "uber.com",
+      "category": "react_spa",
+      "title": "Uber home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-063",
+      "url": "https://www.duolingo.com/",
+      "domain": "duolingo.com",
+      "category": "react_spa",
+      "title": "Duolingo language app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-064",
+      "url": "https://www.onshape.com/",
+      "domain": "onshape.com",
+      "category": "react_spa",
+      "title": "Onshape CAD app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-065",
+      "url": "https://www.descript.com/",
+      "domain": "descript.com",
+      "category": "react_spa",
+      "title": "Descript editing app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-066",
+      "url": "https://runwayml.com/",
+      "domain": "runwayml.com",
+      "category": "react_spa",
+      "title": "Runway AI video app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-067",
+      "url": "https://v0.dev/",
+      "domain": "v0.dev",
+      "category": "react_spa",
+      "title": "v0 app builder",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-068",
+      "url": "https://bolt.new/",
+      "domain": "bolt.new",
+      "category": "react_spa",
+      "title": "Bolt app builder",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-069",
+      "url": "https://cal.com/",
+      "domain": "cal.com",
+      "category": "react_spa",
+      "title": "Cal.com scheduling app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-070",
+      "url": "https://linktr.ee/",
+      "domain": "linktr.ee",
+      "category": "react_spa",
+      "title": "Linktree profile app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-071",
+      "url": "https://www.hulu.com/",
+      "domain": "hulu.com",
+      "category": "react_spa",
+      "title": "Hulu streaming home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-072",
+      "url": "https://www.disneyplus.com/",
+      "domain": "disneyplus.com",
+      "category": "react_spa",
+      "title": "Disney+ home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-073",
+      "url": "https://www.roku.com/",
+      "domain": "roku.com",
+      "category": "react_spa",
+      "title": "Roku home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-074",
+      "url": "https://www.surveymonkey.com/",
+      "domain": "surveymonkey.com",
+      "category": "react_spa",
+      "title": "SurveyMonkey app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-075",
+      "url": "https://www.hotjar.com/",
+      "domain": "hotjar.com",
+      "category": "react_spa",
+      "title": "Hotjar home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-076",
+      "url": "https://www.productboard.com/",
+      "domain": "productboard.com",
+      "category": "react_spa",
+      "title": "Productboard app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-077",
+      "url": "https://www.wrike.com/",
+      "domain": "wrike.com",
+      "category": "react_spa",
+      "title": "Wrike work management",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-078",
+      "url": "https://www.teamwork.com/",
+      "domain": "teamwork.com",
+      "category": "react_spa",
+      "title": "Teamwork projects",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-079",
+      "url": "https://mintlify.com/",
+      "domain": "mintlify.com",
+      "category": "react_spa",
+      "title": "Mintlify docs app",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-080",
+      "url": "https://logseq.com/",
+      "domain": "logseq.com",
+      "category": "react_spa",
+      "title": "Logseq home",
+      "expectedChallenge": "Client-rendered app shell; the main content is built by JavaScript"
+    },
+    {
+      "id": "url-081",
+      "url": "https://fly.io/pricing",
+      "domain": "fly.io",
+      "category": "saas_pricing",
+      "title": "Fly.io pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-082",
+      "url": "https://www.heroku.com/pricing",
+      "domain": "heroku.com",
+      "category": "saas_pricing",
+      "title": "Heroku pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-083",
+      "url": "https://www.linode.com/pricing/",
+      "domain": "linode.com",
+      "category": "saas_pricing",
+      "title": "Akamai Linode pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-084",
+      "url": "https://aws.amazon.com/pricing/",
+      "domain": "aws.amazon.com",
+      "category": "saas_pricing",
+      "title": "AWS pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-085",
+      "url": "https://cloud.google.com/pricing",
+      "domain": "cloud.google.com",
+      "category": "saas_pricing",
+      "title": "Google Cloud pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-086",
+      "url": "https://azure.microsoft.com/en-us/pricing/",
+      "domain": "azure.microsoft.com",
+      "category": "saas_pricing",
+      "title": "Azure pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-087",
+      "url": "https://www.mailchimp.com/pricing/",
+      "domain": "mailchimp.com",
+      "category": "saas_pricing",
+      "title": "Mailchimp pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-088",
+      "url": "https://www.twilio.com/en-us/pricing",
+      "domain": "twilio.com",
+      "category": "saas_pricing",
+      "title": "Twilio pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-089",
+      "url": "https://www.docusign.com/pricing",
+      "domain": "docusign.com",
+      "category": "saas_pricing",
+      "title": "DocuSign pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-090",
+      "url": "https://www.rippling.com/pricing",
+      "domain": "rippling.com",
+      "category": "saas_pricing",
+      "title": "Rippling pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-091",
+      "url": "https://www.bamboohr.com/pricing",
+      "domain": "bamboohr.com",
+      "category": "saas_pricing",
+      "title": "BambooHR pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-092",
+      "url": "https://www.xero.com/pricing/",
+      "domain": "xero.com",
+      "category": "saas_pricing",
+      "title": "Xero pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-093",
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "domain": "quickbooks.intuit.com",
+      "category": "saas_pricing",
+      "title": "QuickBooks pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-094",
+      "url": "https://www.freshbooks.com/pricing",
+      "domain": "freshbooks.com",
+      "category": "saas_pricing",
+      "title": "FreshBooks pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-095",
+      "url": "https://close.com/pricing",
+      "domain": "close.com",
+      "category": "saas_pricing",
+      "title": "Close CRM pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-096",
+      "url": "https://www.postman.com/pricing/",
+      "domain": "postman.com",
+      "category": "saas_pricing",
+      "title": "Postman pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-097",
+      "url": "https://sentry.io/pricing/",
+      "domain": "sentry.io",
+      "category": "saas_pricing",
+      "title": "Sentry pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-098",
+      "url": "https://www.pagerduty.com/pricing/",
+      "domain": "pagerduty.com",
+      "category": "saas_pricing",
+      "title": "PagerDuty pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-099",
+      "url": "https://www.newrelic.com/pricing",
+      "domain": "newrelic.com",
+      "category": "saas_pricing",
+      "title": "New Relic pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-100",
+      "url": "https://www.mongodb.com/pricing",
+      "domain": "mongodb.com",
+      "category": "saas_pricing",
+      "title": "MongoDB pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-101",
+      "url": "https://upstash.com/pricing",
+      "domain": "upstash.com",
+      "category": "saas_pricing",
+      "title": "Upstash pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-102",
+      "url": "https://www.algolia.com/pricing/",
+      "domain": "algolia.com",
+      "category": "saas_pricing",
+      "title": "Algolia pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-103",
+      "url": "https://clerk.com/pricing",
+      "domain": "clerk.com",
+      "category": "saas_pricing",
+      "title": "Clerk pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-104",
+      "url": "https://www.n8n.io/pricing/",
+      "domain": "n8n.io",
+      "category": "saas_pricing",
+      "title": "n8n pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-105",
+      "url": "https://retool.com/pricing",
+      "domain": "retool.com",
+      "category": "saas_pricing",
+      "title": "Retool pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-106",
+      "url": "https://bubble.io/pricing",
+      "domain": "bubble.io",
+      "category": "saas_pricing",
+      "title": "Bubble pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-107",
+      "url": "https://buffer.com/pricing",
+      "domain": "buffer.com",
+      "category": "saas_pricing",
+      "title": "Buffer pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-108",
+      "url": "https://www.hootsuite.com/plans",
+      "domain": "hootsuite.com",
+      "category": "saas_pricing",
+      "title": "Hootsuite plans",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-109",
+      "url": "https://ahrefs.com/pricing",
+      "domain": "ahrefs.com",
+      "category": "saas_pricing",
+      "title": "Ahrefs pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-110",
+      "url": "https://www.semrush.com/prices/",
+      "domain": "semrush.com",
+      "category": "saas_pricing",
+      "title": "Semrush pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-111",
+      "url": "https://mixpanel.com/pricing/",
+      "domain": "mixpanel.com",
+      "category": "saas_pricing",
+      "title": "Mixpanel pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-112",
+      "url": "https://amplitude.com/pricing",
+      "domain": "amplitude.com",
+      "category": "saas_pricing",
+      "title": "Amplitude pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-113",
+      "url": "https://posthog.com/pricing",
+      "domain": "posthog.com",
+      "category": "saas_pricing",
+      "title": "PostHog pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-114",
+      "url": "https://www.launchdarkly.com/pricing/",
+      "domain": "launchdarkly.com",
+      "category": "saas_pricing",
+      "title": "LaunchDarkly pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-115",
+      "url": "https://www.databricks.com/product/pricing",
+      "domain": "databricks.com",
+      "category": "saas_pricing",
+      "title": "Databricks pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-116",
+      "url": "https://elevenlabs.io/pricing",
+      "domain": "elevenlabs.io",
+      "category": "saas_pricing",
+      "title": "ElevenLabs pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-117",
+      "url": "https://www.runpod.io/pricing",
+      "domain": "runpod.io",
+      "category": "saas_pricing",
+      "title": "RunPod pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-118",
+      "url": "https://modal.com/pricing",
+      "domain": "modal.com",
+      "category": "saas_pricing",
+      "title": "Modal pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-119",
+      "url": "https://www.together.ai/pricing",
+      "domain": "together.ai",
+      "category": "saas_pricing",
+      "title": "Together AI pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-120",
+      "url": "https://fireworks.ai/pricing",
+      "domain": "fireworks.ai",
+      "category": "saas_pricing",
+      "title": "Fireworks AI pricing",
+      "expectedChallenge": "Interactive pricing toggle and tier comparison table built by client-side JavaScript"
+    },
+    {
+      "id": "url-121",
+      "url": "https://docs.x.com/x-api/introduction",
+      "domain": "docs.x.com",
+      "category": "interactive_docs",
+      "title": "X API introduction",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-122",
+      "url": "https://developer.spotify.com/documentation/web-api",
+      "domain": "developer.spotify.com",
+      "category": "interactive_docs",
+      "title": "Spotify Web API docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-123",
+      "url": "https://docs.sendgrid.com/api-reference/how-to-use-the-sendgrid-v3-api",
+      "domain": "docs.sendgrid.com",
+      "category": "interactive_docs",
+      "title": "SendGrid v3 API reference",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-124",
+      "url": "https://docs.mapbox.com/api/",
+      "domain": "docs.mapbox.com",
+      "category": "interactive_docs",
+      "title": "Mapbox API docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-125",
+      "url": "https://developer.paypal.com/api/rest/",
+      "domain": "developer.paypal.com",
+      "category": "interactive_docs",
+      "title": "PayPal REST API docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-126",
+      "url": "https://developer.squareup.com/docs",
+      "domain": "developer.squareup.com",
+      "category": "interactive_docs",
+      "title": "Square developer docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-127",
+      "url": "https://plaid.com/docs/",
+      "domain": "plaid.com",
+      "category": "interactive_docs",
+      "title": "Plaid API docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-128",
+      "url": "https://kubernetes.io/docs/reference/kubernetes-api/",
+      "domain": "kubernetes.io",
+      "category": "interactive_docs",
+      "title": "Kubernetes API reference",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-129",
+      "url": "https://www.postgresql.org/docs/current/",
+      "domain": "postgresql.org",
+      "category": "interactive_docs",
+      "title": "PostgreSQL documentation",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-130",
+      "url": "https://docs.python.org/3/library/",
+      "domain": "docs.python.org",
+      "category": "interactive_docs",
+      "title": "Python standard library docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-131",
+      "url": "https://nodejs.org/api/",
+      "domain": "nodejs.org",
+      "category": "interactive_docs",
+      "title": "Node.js API docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-132",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API",
+      "domain": "developer.mozilla.org",
+      "category": "interactive_docs",
+      "title": "MDN Web API reference",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-133",
+      "url": "https://react.dev/reference/react",
+      "domain": "react.dev",
+      "category": "interactive_docs",
+      "title": "React reference docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-134",
+      "url": "https://nextjs.org/docs",
+      "domain": "nextjs.org",
+      "category": "interactive_docs",
+      "title": "Next.js docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-135",
+      "url": "https://vuejs.org/guide/introduction.html",
+      "domain": "vuejs.org",
+      "category": "interactive_docs",
+      "title": "Vue.js guide",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-136",
+      "url": "https://tailwindcss.com/docs/installation",
+      "domain": "tailwindcss.com",
+      "category": "interactive_docs",
+      "title": "Tailwind CSS docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-137",
+      "url": "https://docs.djangoproject.com/en/5.1/",
+      "domain": "docs.djangoproject.com",
+      "category": "interactive_docs",
+      "title": "Django docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-138",
+      "url": "https://fastapi.tiangolo.com/",
+      "domain": "fastapi.tiangolo.com",
+      "category": "interactive_docs",
+      "title": "FastAPI docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-139",
+      "url": "https://docs.pydantic.dev/latest/",
+      "domain": "docs.pydantic.dev",
+      "category": "interactive_docs",
+      "title": "Pydantic docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-140",
+      "url": "https://docs.mistral.ai/api/",
+      "domain": "docs.mistral.ai",
+      "category": "interactive_docs",
+      "title": "Mistral API docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-141",
+      "url": "https://docs.tavily.com/",
+      "domain": "docs.tavily.com",
+      "category": "interactive_docs",
+      "title": "Tavily docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-142",
+      "url": "https://www.prisma.io/docs",
+      "domain": "prisma.io",
+      "category": "interactive_docs",
+      "title": "Prisma docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-143",
+      "url": "https://orm.drizzle.team/docs/overview",
+      "domain": "orm.drizzle.team",
+      "category": "interactive_docs",
+      "title": "Drizzle ORM docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-144",
+      "url": "https://redis.io/docs/latest/",
+      "domain": "redis.io",
+      "category": "interactive_docs",
+      "title": "Redis docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-145",
+      "url": "https://developer.hashicorp.com/terraform/docs",
+      "domain": "developer.hashicorp.com",
+      "category": "interactive_docs",
+      "title": "Terraform docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-146",
+      "url": "https://docs.oracle.com/en/java/",
+      "domain": "docs.oracle.com",
+      "category": "interactive_docs",
+      "title": "Java documentation",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-147",
+      "url": "https://go.dev/doc/",
+      "domain": "go.dev",
+      "category": "interactive_docs",
+      "title": "Go documentation",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-148",
+      "url": "https://doc.rust-lang.org/book/",
+      "domain": "doc.rust-lang.org",
+      "category": "interactive_docs",
+      "title": "The Rust Book",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-149",
+      "url": "https://docs.swift.org/swift-book/",
+      "domain": "docs.swift.org",
+      "category": "interactive_docs",
+      "title": "Swift book",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-150",
+      "url": "https://kotlinlang.org/docs/home.html",
+      "domain": "kotlinlang.org",
+      "category": "interactive_docs",
+      "title": "Kotlin docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-151",
+      "url": "https://www.typescriptlang.org/docs/",
+      "domain": "typescriptlang.org",
+      "category": "interactive_docs",
+      "title": "TypeScript docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-152",
+      "url": "https://docs.astral.sh/uv/",
+      "domain": "docs.astral.sh",
+      "category": "interactive_docs",
+      "title": "uv documentation",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-153",
+      "url": "https://bun.sh/docs",
+      "domain": "bun.sh",
+      "category": "interactive_docs",
+      "title": "Bun docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-154",
+      "url": "https://deno.com/manual",
+      "domain": "deno.com",
+      "category": "interactive_docs",
+      "title": "Deno manual",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-155",
+      "url": "https://www.electronjs.org/docs",
+      "domain": "electronjs.org",
+      "category": "interactive_docs",
+      "title": "Electron docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-156",
+      "url": "https://docs.flutter.dev/",
+      "domain": "docs.flutter.dev",
+      "category": "interactive_docs",
+      "title": "Flutter docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-157",
+      "url": "https://developer.apple.com/documentation/",
+      "domain": "developer.apple.com",
+      "category": "interactive_docs",
+      "title": "Apple developer documentation",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-158",
+      "url": "https://developer.android.com/reference",
+      "domain": "developer.android.com",
+      "category": "interactive_docs",
+      "title": "Android API reference",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-159",
+      "url": "https://docs.expo.dev/",
+      "domain": "docs.expo.dev",
+      "category": "interactive_docs",
+      "title": "Expo docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-160",
+      "url": "https://reactnative.dev/docs/getting-started",
+      "domain": "reactnative.dev",
+      "category": "interactive_docs",
+      "title": "React Native docs",
+      "expectedChallenge": "Interactive API reference with client-side navigation and try-it consoles"
+    },
+    {
+      "id": "url-161",
+      "url": "https://www.yellowpages.com/",
+      "domain": "yellowpages.com",
+      "category": "antibot_directories",
+      "title": "YellowPages business directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-162",
+      "url": "https://www.yelp.com/",
+      "domain": "yelp.com",
+      "category": "antibot_directories",
+      "title": "Yelp business directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-163",
+      "url": "https://www.glassdoor.com/",
+      "domain": "glassdoor.com",
+      "category": "antibot_directories",
+      "title": "Glassdoor company reviews",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-164",
+      "url": "https://www.crunchbase.com/",
+      "domain": "crunchbase.com",
+      "category": "antibot_directories",
+      "title": "Crunchbase company directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-165",
+      "url": "https://www.capterra.com/",
+      "domain": "capterra.com",
+      "category": "antibot_directories",
+      "title": "Capterra software directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-166",
+      "url": "https://www.producthunt.com/",
+      "domain": "producthunt.com",
+      "category": "antibot_directories",
+      "title": "Product Hunt launch directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-167",
+      "url": "https://www.bbb.org/",
+      "domain": "bbb.org",
+      "category": "antibot_directories",
+      "title": "BBB business profiles",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-168",
+      "url": "https://www.manta.com/",
+      "domain": "manta.com",
+      "category": "antibot_directories",
+      "title": "Manta business directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-169",
+      "url": "https://clutch.co/",
+      "domain": "clutch.co",
+      "category": "antibot_directories",
+      "title": "Clutch agency directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-170",
+      "url": "https://www.goodfirms.co/",
+      "domain": "goodfirms.co",
+      "category": "antibot_directories",
+      "title": "GoodFirms company directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-171",
+      "url": "https://www.designrush.com/",
+      "domain": "designrush.com",
+      "category": "antibot_directories",
+      "title": "DesignRush agency directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-172",
+      "url": "https://www.sortlist.com/",
+      "domain": "sortlist.com",
+      "category": "antibot_directories",
+      "title": "Sortlist agency directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-173",
+      "url": "https://www.getapp.com/",
+      "domain": "getapp.com",
+      "category": "antibot_directories",
+      "title": "GetApp software directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-174",
+      "url": "https://www.softwareadvice.com/",
+      "domain": "softwareadvice.com",
+      "category": "antibot_directories",
+      "title": "Software Advice directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-175",
+      "url": "https://www.trustradius.com/",
+      "domain": "trustradius.com",
+      "category": "antibot_directories",
+      "title": "TrustRadius software reviews",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-176",
+      "url": "https://alternativeto.net/",
+      "domain": "alternativeto.net",
+      "category": "antibot_directories",
+      "title": "AlternativeTo app directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-177",
+      "url": "https://sourceforge.net/",
+      "domain": "sourceforge.net",
+      "category": "antibot_directories",
+      "title": "SourceForge project directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-178",
+      "url": "https://www.thomasnet.com/",
+      "domain": "thomasnet.com",
+      "category": "antibot_directories",
+      "title": "ThomasNet supplier directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-179",
+      "url": "https://www.yell.com/",
+      "domain": "yell.com",
+      "category": "antibot_directories",
+      "title": "Yell UK business directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-180",
+      "url": "https://www.rightmove.co.uk/",
+      "domain": "rightmove.co.uk",
+      "category": "antibot_directories",
+      "title": "Rightmove property listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-181",
+      "url": "https://www.zoopla.co.uk/",
+      "domain": "zoopla.co.uk",
+      "category": "antibot_directories",
+      "title": "Zoopla property listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-182",
+      "url": "https://www.idealista.com/",
+      "domain": "idealista.com",
+      "category": "antibot_directories",
+      "title": "Idealista property listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-183",
+      "url": "https://www.expedia.com/",
+      "domain": "expedia.com",
+      "category": "antibot_directories",
+      "title": "Expedia travel listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-184",
+      "url": "https://www.wellfound.com/",
+      "domain": "wellfound.com",
+      "category": "antibot_directories",
+      "title": "Wellfound startup jobs",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-185",
+      "url": "https://www.dnb.com/",
+      "domain": "dnb.com",
+      "category": "antibot_directories",
+      "title": "Dun and Bradstreet company directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-186",
+      "url": "https://www.zoominfo.com/",
+      "domain": "zoominfo.com",
+      "category": "antibot_directories",
+      "title": "ZoomInfo company directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-187",
+      "url": "https://www.angi.com/",
+      "domain": "angi.com",
+      "category": "antibot_directories",
+      "title": "Angi home services listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-188",
+      "url": "https://www.avvo.com/",
+      "domain": "avvo.com",
+      "category": "antibot_directories",
+      "title": "Avvo attorney directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-189",
+      "url": "https://www.healthgrades.com/",
+      "domain": "healthgrades.com",
+      "category": "antibot_directories",
+      "title": "Healthgrades provider directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-190",
+      "url": "https://www.zocdoc.com/",
+      "domain": "zocdoc.com",
+      "category": "antibot_directories",
+      "title": "Zocdoc doctor directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-191",
+      "url": "https://www.opentable.com/",
+      "domain": "opentable.com",
+      "category": "antibot_directories",
+      "title": "OpenTable restaurant listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-192",
+      "url": "https://www.seatgeek.com/",
+      "domain": "seatgeek.com",
+      "category": "antibot_directories",
+      "title": "SeatGeek event listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-193",
+      "url": "https://www.cars.com/",
+      "domain": "cars.com",
+      "category": "antibot_directories",
+      "title": "Cars.com vehicle listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-194",
+      "url": "https://www.realtor.com/",
+      "domain": "realtor.com",
+      "category": "antibot_directories",
+      "title": "Realtor.com property listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-195",
+      "url": "https://www.apartments.com/",
+      "domain": "apartments.com",
+      "category": "antibot_directories",
+      "title": "Apartments.com rental listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-196",
+      "url": "https://www.discogs.com/",
+      "domain": "discogs.com",
+      "category": "antibot_directories",
+      "title": "Discogs music marketplace",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-197",
+      "url": "https://www.pagesjaunes.fr/",
+      "domain": "pagesjaunes.fr",
+      "category": "antibot_directories",
+      "title": "Pages Jaunes directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-198",
+      "url": "https://www.gelbeseiten.de/",
+      "domain": "gelbeseiten.de",
+      "category": "antibot_directories",
+      "title": "Gelbe Seiten directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-199",
+      "url": "https://www.kompass.com/",
+      "domain": "kompass.com",
+      "category": "antibot_directories",
+      "title": "Kompass supplier directory",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    },
+    {
+      "id": "url-200",
+      "url": "https://www.realestate.com.au/",
+      "domain": "realestate.com.au",
+      "category": "antibot_directories",
+      "title": "realestate.com.au listings",
+      "expectedChallenge": "Anti-scraping protection on listing pages: bot interstitials, rate limits, or login walls"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScrapeBench 2026 — 200-URL Hostile Web Benchmark | Context.dev</title>
+  <meta name="description" content="Open-source 200-URL hostile web scraping benchmark comparing Context.dev against raw HTTP, Jina Reader, local headless Edge, and optional API providers." />
+  <link rel="icon" type="image/svg+xml" href="assets/context-dev-logomark-blue.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <a href="https://www.context.dev/" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="Context.dev">
+          <img src="assets/context-dev-logo-blue-black.svg" alt="Context.dev" class="brand-logo" width="148" height="26" />
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="app-wordmark">ScrapeBench <span class="year-tag">2026</span></span>
+      </div>
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#leaderboardSection">Leaderboard</a>
+        <a href="#matrixSection">Categories</a>
+        <a href="#scorecardSection">200-URL Scorecard</a>
+      </nav>
+      <div class="header-actions">
+        <span id="modeBadge" class="status-pill pill-blue">Loading…</span>
+        <a href="data/scrapebench-data.json" download="scrapebench-data.json" class="btn btn-secondary">Export JSON</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">OPEN-SOURCE 200-URL HOSTILE WEB BENCHMARK</div>
+        <h1 class="hero-title" id="heroTitle">Which web scraper survives the real hostile web?</h1>
+        <p class="hero-subtitle">
+          A reproducible harness testing <strong>Context.dev</strong> against Naive Raw HTTP, Jina Reader, local Playwright Edge, and optional API scrapers across 200 real Cloudflare WAF, React SPA, SaaS pricing, interactive docs, and anti-bot directory targets.
+        </p>
+
+        <div class="kpi-grid" aria-label="Headline benchmark metrics">
+          <article class="kpi-card">
+            <div class="kpi-label">Hostile Web Corpus</div>
+            <div class="kpi-value doto" id="kpiTotalUrls">200</div>
+            <div class="kpi-meta">5 strata &times; 40 SSRF-safe public URLs</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Audited URLs</div>
+            <div class="kpi-value doto" id="kpiCompletedUrls">0</div>
+            <div class="kpi-meta" id="kpiCompletedMeta">Pending benchmark execution</div>
+          </article>
+          <article class="kpi-card kpi-card-accent">
+            <div class="kpi-label">Top Pass Rate</div>
+            <div class="kpi-value doto" id="kpiTopPassRate">—</div>
+            <div class="kpi-meta" id="kpiTopProvider">Run benchmark to populate</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Credits Consumed</div>
+            <div class="kpi-value doto" id="kpiCredits">0</div>
+            <div class="kpi-meta" id="kpiCreditsMeta">Context.dev ambassador allocation</div>
+          </article>
+        </div>
+
+        <div id="baselineNotice" class="notice-banner hidden" role="status">
+          <div class="notice-content">
+            <strong>Catalog Preview Mode:</strong> All 200 curated hostile URLs are loaded below for inspection. No live benchmark numbers are fabricated here—run <code>npm run bench -- --dry-run</code> or <code>npm run bench -- --max-credits 2500</code> to populate live telemetry and side-by-side Markdown diffs.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leaderboardSection" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Provider Leaderboard &amp; Token Economics</h2>
+            <p class="section-subtitle">
+              Pass rate requires non-blocked content (&ge; 25 words, non-empty shell). Downstream LLM cost models feeding extracted output into 1,000,000 agent calls.
+            </p>
+          </div>
+          <div class="pricing-toggle" role="group" aria-label="LLM input token pricing tier">
+            <span class="toggle-label">LLM Input Rate:</span>
+            <button type="button" class="tier-btn active" data-tier="mini015Usd" data-rate="$0.15/1M">Mini ($0.15/1M)</button>
+            <button type="button" class="tier-btn" data-tier="standard100Usd" data-rate="$1.00/1M">Standard ($1.00/1M)</button>
+            <button type="button" class="tier-btn" data-tier="frontier300Usd" data-rate="$3.00/1M">Frontier ($3.00/1M)</button>
+          </div>
+        </div>
+
+        <div class="card table-wrap">
+          <table class="data-table" id="leaderboardTable">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>Status</th>
+                <th>Pass Rate</th>
+                <th class="num">p50 / p95 ms</th>
+                <th class="num">Avg Words</th>
+                <th class="num">Avg Tokens</th>
+                <th class="num" id="llmCostHeader">LLM Cost / 1M Calls</th>
+                <th class="num">API $/1K OK</th>
+                <th>Failure Breakdown</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody">
+              <tr><td colspan="9" class="empty-cell">Loading leaderboard…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="matrixSection" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Failure &amp; Pass Matrix by Hostile Stratum</h2>
+            <p class="section-subtitle">
+              Balanced 5-stratum breakdown isolating WAF challenges, client-side JavaScript hydration, pricing tables, interactive API docs, and anti-bot directories.
+            </p>
+          </div>
+        </div>
+        <div class="matrix-grid" id="categoryMatrix"></div>
+      </div>
+    </section>
+
+    <section id="scorecardSection" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">200-URL Interactive Scorecard</h2>
+            <p class="section-subtitle">
+              Click any row to open the side-by-side Naive Raw HTTP vs. provider extraction drawer.
+            </p>
+          </div>
+          <div class="results-meta" id="resultsCount">Showing 0 of 200 URLs</div>
+        </div>
+
+        <div class="filter-bar card">
+          <div class="filter-group filter-search">
+            <label for="searchInput" class="sr-only">Search domains or URLs</label>
+            <input type="search" id="searchInput" placeholder="Search domain, title, URL, or challenge (e.g. openai, pricing, cloudflare)…" autocomplete="off" />
+          </div>
+          <div class="filter-group">
+            <label for="categoryFilter" class="sr-only">Filter by category</label>
+            <select id="categoryFilter">
+              <option value="all">All 5 Categories</option>
+              <option value="cloudflare_waf">Cloudflare / WAF (40)</option>
+              <option value="react_spa">React / JS SPAs (40)</option>
+              <option value="saas_pricing">SaaS Pricing Tables (40)</option>
+              <option value="interactive_docs">Interactive API Docs (40)</option>
+              <option value="antibot_directories">Anti-Bot Directories (40)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="statusFilter" class="sr-only">Filter by audit outcome</label>
+            <select id="statusFilter">
+              <option value="all">All 200 URLs</option>
+              <option value="audited">Audited Only</option>
+              <option value="contextdev_pass">Context.dev Passed</option>
+              <option value="raw_failed">Naive Raw HTTP Failed</option>
+              <option value="pending">Pending Catalog</option>
+            </select>
+          </div>
+          <button type="button" id="resetFiltersBtn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <div class="card table-wrap">
+          <table class="data-table scorecard-table" id="scorecardTable">
+            <thead>
+              <tr>
+                <th>ID &amp; Target</th>
+                <th>Category</th>
+                <th>Context.dev</th>
+                <th>Naive Raw HTTP</th>
+                <th>Jina Reader</th>
+                <th>Local Edge</th>
+                <th class="num">Action</th>
+              </tr>
+            </thead>
+            <tbody id="scorecardBody">
+              <tr><td colspan="7" class="empty-cell">Loading scorecard…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/context-dev-logomark-blue.svg" alt="Context.dev logomark" width="24" height="17" />
+        <span><strong>ScrapeBench 2026</strong> · Open-source hostile web scraping benchmark.</span>
+      </div>
+      <div class="footer-disclosure">
+        Disclosure: <strong>Context.dev</strong> provides API credits for this project. All benchmark runs use strict SSRF validation and deterministic pass criteria.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Side-by-side comparison drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="detailDrawer" class="detail-drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-header">
+      <div class="drawer-heading">
+        <div class="drawer-eyebrow" id="drawerMeta">URL-001 · CATEGORY</div>
+        <h3 id="drawerTitle" class="drawer-title">Target Domain</h3>
+        <a id="drawerUrlLink" href="#" target="_blank" rel="noopener noreferrer" class="drawer-url">https://example.org</a>
+      </div>
+      <button type="button" id="closeDrawerBtn" class="btn btn-icon" aria-label="Close comparison drawer">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="challenge-box">
+        <span class="challenge-label">Expected Hostile Challenge:</span>
+        <span id="drawerChallenge">—</span>
+      </div>
+
+      <div class="drawer-metrics-grid" id="drawerMetricsGrid"></div>
+
+      <div class="diff-controls">
+        <div class="diff-side-label">Left Pane: <strong>Naive Raw HTTP</strong></div>
+        <div class="diff-side-select">
+          <label for="compareProviderSelect">Right Pane:</label>
+          <select id="compareProviderSelect"></select>
+        </div>
+      </div>
+
+      <div class="diff-grid">
+        <div class="diff-pane">
+          <div class="diff-pane-header">
+            <span>Naive Raw HTTP</span>
+            <span id="leftPaneBadge" class="badge badge-neutral">Pending</span>
+          </div>
+          <div class="diff-pane-stats" id="leftPaneStats">—</div>
+          <pre class="diff-code" id="leftPaneSample">No sample captured yet.</pre>
+        </div>
+        <div class="diff-pane diff-pane-primary">
+          <div class="diff-pane-header">
+            <span id="rightPaneTitle">Context.dev</span>
+            <span id="rightPaneBadge" class="badge badge-neutral">Pending</span>
+          </div>
+          <div class="diff-pane-stats" id="rightPaneStats">—</div>
+          <pre class="diff-code" id="rightPaneSample">No sample captured yet.</pre>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

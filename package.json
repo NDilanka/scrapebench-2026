@@ -1,0 +1,17 @@
+{
+  "name": "scrapebench-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ScrapeBench 2026 - Open-source 200-URL Hostile Web Benchmark powered by Context.dev",
+  "scripts": {
+    "test": "node --test test/**/*.test.mjs",
+    "validate:urls": "node scripts/validate-urls.mjs",
+    "check:compliance": "node scripts/check-compliance.mjs",
+    "bench": "node src/bench/cli.mjs",
+    "verify:web": "python scripts/verify_web.py"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
