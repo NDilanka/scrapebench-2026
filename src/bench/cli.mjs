@@ -96,7 +96,7 @@ Options:
   --resume                 Resume from existing checkpoint file
   --checkpoint <path>      Custom checkpoint file path (default: data/.bench-checkpoint.json)
   --out <path>             Output path for summary JSON (default: data/summary-stats.json)
-  --providers <list>       Comma-separated providers (contextdev,raw_http,jina_reader,local_edge,firecrawl,exa,tavily)
+  --providers <list>       Comma-separated providers (contextdev,raw_http,jina_reader,local_edge,firecrawl,exa,tavily,tinyfish)
   --categories <list>      Comma-separated categories (cloudflare_waf,react_spa,saas_pricing,interactive_docs,antibot_directories)
   --help, -h               Show this help text
 `);

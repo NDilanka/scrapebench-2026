@@ -11,6 +11,7 @@ import {
   scrapeWithLocalEdge,
   scrapeWithRawHttp,
   scrapeWithTavily,
+  scrapeWithTinyFish,
 } from '../src/bench/providers.mjs';
 
 function mockResponse({ status = 200, body = '', headers = {} } = {}) {
@@ -29,7 +30,7 @@ function mockResponse({ status = 200, body = '', headers = {} } = {}) {
 
 test('listProviders includes all expected ScrapeBench adapters', () => {
   const ids = listProviders();
-  for (const expected of ['context.dev', 'raw-http', 'jina-reader', 'firecrawl', 'exa', 'tavily', 'local-edge']) {
+  for (const expected of ['context.dev', 'raw-http', 'jina-reader', 'firecrawl', 'exa', 'tavily', 'tinyfish', 'local-edge']) {
     assert.ok(ids.includes(expected), `Missing provider ${expected}`);
   }
 });
@@ -116,11 +117,14 @@ test('scrapeWithJinaReader fetches markdown cleanly', async () => {
 
 test('optional adapters return not_configured cleanly when API keys are absent', async () => {
   const emptyEnv = {};
-  const [fc, exa, tav] = await Promise.all([
+  const [fc, exa, tav, tf] = await Promise.all([
     scrapeWithFirecrawl('https://docs.context.dev/', { env: emptyEnv }),
     scrapeWithExa('https://docs.context.dev/', { env: emptyEnv }),
     scrapeWithTavily('https://docs.context.dev/', { env: emptyEnv }),
+    scrapeWithTinyFish('https://docs.context.dev/', { env: emptyEnv }),
   ]);
+  assert.equal(tf.status, 'not_configured');
+  assert.equal(tf.ok, false);
 
   assert.equal(fc.status, 'not_configured');
   assert.equal(exa.status, 'not_configured');
@@ -151,4 +155,27 @@ test('scrapeWithLocalEdge handles missing executable and mocked Playwright outpu
   assert.equal(ok.ok, true);
   assert.equal(ok.provider, 'local-edge');
   assert.ok(ok.text.includes('Context.dev Documentation'));
+});
+
+test('scrapeWithTinyFish returns markdown from results[0].text and surfaces errors[]', async () => {
+  let sent = null;
+  const ok = await scrapeWithTinyFish('https://docs.context.dev/', {
+    apiKey: 'fake-key-for-unit-test',
+    fetchImpl: async (url, init) => {
+      sent = { url, init };
+      return { ok: true, status: 200, json: async () => ({ results: [{ url: 'https://docs.context.dev/', text: '# Docs' }], errors: [] }) };
+    },
+  });
+  assert.equal(sent.url, 'https://api.fetch.tinyfish.ai');
+  assert.equal(sent.init.headers['X-API-Key'], 'fake-key-for-unit-test');
+  assert.deepEqual(JSON.parse(sent.init.body).urls, ['https://docs.context.dev/']);
+  assert.equal(ok.ok, true);
+  assert.equal(ok.markdown, '# Docs');
+
+  const failed = await scrapeWithTinyFish('https://docs.context.dev/', {
+    apiKey: 'fake-key-for-unit-test',
+    fetchImpl: async () => ({ ok: true, status: 200, json: async () => ({ results: [], errors: [{ url: 'https://docs.context.dev/', error: 'timeout' }] }) }),
+  });
+  assert.equal(failed.ok, false);
+  assert.equal(failed.error, 'timeout');
 });
