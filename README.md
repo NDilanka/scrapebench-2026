@@ -95,7 +95,7 @@ Each URL points to a distinct site. The category is a stratum label, not a per-U
 The benchmark runs on Node 24 or newer, as ES modules, with no npm dependencies.
 
 - `src/bench/contextdev.mjs`: Context.dev adapter (`POST /v1/web/scrape`).
-- `src/bench/providers.mjs`: Naive Raw HTTP, Jina Reader, Local Edge, and the optional Firecrawl, Exa, and Tavily adapters. Optional providers without a key report `not_configured`.
+- `src/bench/providers.mjs`: Naive Raw HTTP, Jina Reader, Local Edge, and the optional Firecrawl, Exa, Tavily and TinyFish Fetch adapters. Optional providers without a key report `not_configured`.
 - `src/bench/ssrf.mjs`: URL guard. It accepts only http and https URLs on ports 80 and 443, rejects bare IP addresses and internal names, and blocks any host that resolves to a private or reserved address.
 - `src/bench/metrics.mjs`: token estimate, latency percentiles, and downstream cost.
 - `src/bench/runner.mjs`: stratified selection, pass rules, checkpoints, and summary output.
@@ -134,7 +134,7 @@ npm run bench -- --help
 | `--resume` | Continue from the checkpoint file |
 | `--checkpoint PATH` | Use another checkpoint file |
 | `--out PATH` | Write the summary JSON to another path |
-| `--providers LIST` | Comma-separated: `contextdev`, `raw_http`, `jina_reader`, `local_edge`, `firecrawl`, `exa`, `tavily` |
+| `--providers LIST` | Comma-separated: `contextdev`, `raw_http`, `jina_reader`, `local_edge`, `firecrawl`, `exa`, `tavily`, `tinyfish` |
 | `--categories LIST` | Comma-separated category keys from the dataset |
 
 Every run rewrites `data/summary-stats.json` and `web/data/scrapebench-data.json`. The CLI has no option for a separate web output path yet, so copy the published files before a test run.

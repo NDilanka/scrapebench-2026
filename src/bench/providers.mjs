@@ -560,6 +560,83 @@ export async function scrapeWithTavily(
   }
 }
 
+export async function scrapeWithTinyFish(
+  targetUrl,
+  {
+    apiKey = undefined,
+    env = process.env,
+    envFile = null,
+    searchDefaultFiles = false,
+    timeoutMs = 25_000,
+    fetchImpl = fetch,
+  } = {}
+) {
+  const provider = 'tinyfish';
+  const checked = guardSsrfSync(provider, targetUrl);
+  if (!checked.ok) return checked.result;
+
+  const resolvedKey =
+    typeof apiKey === 'string'
+      ? apiKey.trim()
+      : loadEnvVar('TINYFISH_API_KEY', { env, envFile, searchDefaultFiles });
+
+  if (!resolvedKey) {
+    return makeBaseResult(provider, checked.normalizedUrl, {
+      status: 'not_configured',
+      error: 'TINYFISH_API_KEY not configured',
+    });
+  }
+
+  const started = performance.now();
+  try {
+    // ttl 0 asks TinyFish Fetch for a live fetch instead of a cached copy.
+    const res = await fetchImpl('https://api.fetch.tinyfish.ai', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        'X-API-Key': resolvedKey,
+        'X-TF-Client-Name': 'scrapebench-2026',
+      },
+      body: JSON.stringify({ urls: [checked.normalizedUrl], format: 'markdown', ttl: 0 }),
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+    const latencyMs = Math.round(performance.now() - started);
+    let json = null;
+    try {
+      json = await res.json();
+    } catch {
+      json = null;
+    }
+
+    const first = Array.isArray(json?.results) ? json.results[0] : null;
+    const failure = Array.isArray(json?.errors) ? json.errors[0] : null;
+    const content = typeof first?.text === 'string' ? first.text : '';
+    const ok = res.ok && content.length > 0;
+    // Per-URL failures arrive in errors[] with HTTP 200, so map their code to a status.
+    const failureStatus = { bot_blocked: 'blocked', timeout: 'timeout' }[failure?.error] ?? 'error';
+    const apiError = json?.error?.message || json?.error?.code || json?.error;
+    return makeBaseResult(provider, checked.normalizedUrl, {
+      status: ok ? 'ok' : failureStatus,
+      ok,
+      httpStatus: res.status,
+      latencyMs,
+      markdown: content,
+      text: content,
+      creditsConsumed: ok ? 1 : 0,
+      error: ok ? null : String(failure?.error || apiError || `TinyFish HTTP ${res.status}`).slice(0, 240),
+      metrics: computeTokenBloat({ contentText: content }),
+    });
+  } catch (err) {
+    const timedOut = err instanceof Error && (err.name === 'TimeoutError' || err.name === 'AbortError');
+    return makeBaseResult(provider, checked.normalizedUrl, {
+      status: timedOut ? 'timeout' : 'error',
+      latencyMs: Math.round(performance.now() - started),
+      error: timedOut ? `TinyFish timed out after ${timeoutMs}ms` : err instanceof Error ? err.message : 'Network error',
+    });
+  }
+}
+
 export function resolveEdgeExecutable({ env = process.env, existsFn = existsSync } = {}) {
   const explicit = env?.EDGE_EXECUTABLE_PATH?.trim();
   if (explicit && existsFn(explicit)) return explicit;
@@ -716,6 +793,11 @@ export const PROVIDERS = Object.freeze({
     id: 'tavily',
     label: 'Tavily',
     scrape: scrapeWithTavily,
+  },
+  tinyfish: {
+    id: 'tinyfish',
+    label: 'TinyFish Fetch',
+    scrape: scrapeWithTinyFish,
   },
   'local-edge': {
     id: 'local-edge',

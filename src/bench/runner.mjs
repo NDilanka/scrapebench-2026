@@ -18,6 +18,7 @@ import {
   scrapeWithLocalEdge,
   scrapeWithRawHttp,
   scrapeWithTavily,
+  scrapeWithTinyFish,
 } from './providers.mjs';
 
 const MODULE_DIR = dirname(fileURLToPath(import.meta.url));
@@ -88,6 +89,13 @@ export const PROVIDER_CATALOG = Object.freeze({
     pricingNote: 'Optional (~$1.00 per 1K extract calls)',
     defaultFn: scrapeWithTavily,
   },
+  tinyfish: {
+    id: 'tinyfish',
+    label: 'TinyFish Fetch',
+    unitCostUsd: null,
+    pricingNote: 'Not set: fill from the vendor pricing page before publishing costs',
+    defaultFn: scrapeWithTinyFish,
+  },
 });
 
 export const DEFAULT_PROVIDERS = Object.freeze([
@@ -98,6 +106,7 @@ export const DEFAULT_PROVIDERS = Object.freeze([
   'firecrawl',
   'exa',
   'tavily',
+  'tinyfish',
 ]);
 
 const PROVIDER_ALIASES = Object.freeze({
@@ -117,6 +126,7 @@ const PROVIDER_ALIASES = Object.freeze({
   firecrawl: 'firecrawl',
   exa: 'exa',
   tavily: 'tavily',
+  tinyfish: 'tinyfish',
 });
 
 const FAILURE_KEYS = Object.freeze([
@@ -407,7 +417,8 @@ export function buildSummaryStats({
       avgTokenEstimate,
       downstreamCostPer1M: llmBreakdown.mini015Usd ?? 0,
       downstreamCostBreakdown: llmBreakdown,
-      costPer1kSuccessfulPages: costEcon.costPer1kSuccessUsd,
+      // A null unit cost means unknown, not free.
+      costPer1kSuccessfulPages: meta.unitCostUsd === null ? null : costEcon.costPer1kSuccessUsd,
       creditsConsumed: totalCredits,
       failureBreakdown,
     };
