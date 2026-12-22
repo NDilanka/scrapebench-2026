@@ -6,6 +6,7 @@ import test from 'node:test';
 import { formatLeaderboardTable, parseCliArgs } from '../src/bench/cli.mjs';
 import {
   CATEGORY_ORDER,
+  buildSummaryStats,
   evaluateProviderResult,
   runBenchmark,
   selectUrls,
@@ -280,4 +281,16 @@ test('parseCliArgs parses flags and defaults cleanly', () => {
   assert.equal(custom.out, 'data/custom.json');
   assert.deepEqual(custom.providers, ['contextdev', 'raw_http', 'jina_reader']);
   assert.deepEqual(custom.categories, ['cloudflare_waf', 'react_spa']);
+});
+
+test('buildSummaryStats leaves cost empty when a provider has no unit cost', () => {
+  const outcome = { status: 'pass', passed: true, latencyMs: 500, creditsConsumed: 1 };
+  const summary = buildSummaryStats({
+    providers: ['exa', 'tinyfish', 'raw_http'],
+    records: [{ id: 'url-001', category: 'saas_pricing', providers: { exa: outcome, tinyfish: outcome, raw_http: outcome } }],
+  });
+  const cost = (id) => summary.leaderboard.find((r) => r.provider === id).costPer1kSuccessfulPages;
+  assert.equal(cost('exa'), 1);
+  assert.equal(cost('raw_http'), 0);
+  assert.equal(cost('tinyfish'), null);
 });

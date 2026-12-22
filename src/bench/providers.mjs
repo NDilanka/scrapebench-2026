@@ -613,15 +613,18 @@ export async function scrapeWithTinyFish(
     const failure = Array.isArray(json?.errors) ? json.errors[0] : null;
     const content = typeof first?.text === 'string' ? first.text : '';
     const ok = res.ok && content.length > 0;
+    // Per-URL failures arrive in errors[] with HTTP 200, so map their code to a status.
+    const failureStatus = { bot_blocked: 'blocked', timeout: 'timeout' }[failure?.error] ?? 'error';
+    const apiError = json?.error?.message || json?.error?.code || json?.error;
     return makeBaseResult(provider, checked.normalizedUrl, {
-      status: ok ? 'ok' : 'error',
+      status: ok ? 'ok' : failureStatus,
       ok,
       httpStatus: res.status,
       latencyMs,
       markdown: content,
       text: content,
       creditsConsumed: ok ? 1 : 0,
-      error: ok ? null : String(failure?.error || json?.error || `TinyFish HTTP ${res.status}`).slice(0, 240),
+      error: ok ? null : String(failure?.error || apiError || `TinyFish HTTP ${res.status}`).slice(0, 240),
       metrics: computeTokenBloat({ contentText: content }),
     });
   } catch (err) {

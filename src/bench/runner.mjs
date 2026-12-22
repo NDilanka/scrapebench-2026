@@ -417,7 +417,8 @@ export function buildSummaryStats({
       avgTokenEstimate,
       downstreamCostPer1M: llmBreakdown.mini015Usd ?? 0,
       downstreamCostBreakdown: llmBreakdown,
-      costPer1kSuccessfulPages: costEcon.costPer1kSuccessUsd,
+      // A null unit cost means unknown, not free.
+      costPer1kSuccessfulPages: meta.unitCostUsd === null ? null : costEcon.costPer1kSuccessUsd,
       creditsConsumed: totalCredits,
       failureBreakdown,
     };

@@ -177,5 +177,24 @@ test('scrapeWithTinyFish returns markdown from results[0].text and surfaces erro
     fetchImpl: async () => ({ ok: true, status: 200, json: async () => ({ results: [], errors: [{ url: 'https://docs.context.dev/', error: 'timeout' }] }) }),
   });
   assert.equal(failed.ok, false);
+  assert.equal(failed.status, 'timeout');
   assert.equal(failed.error, 'timeout');
+});
+
+test('scrapeWithTinyFish maps bot blocks and reads the API error message', async () => {
+  const run = (response) =>
+    scrapeWithTinyFish('https://docs.context.dev/', { apiKey: 'fake-key-for-unit-test', fetchImpl: async () => response });
+
+  const blocked = await run({ ok: true, status: 200, json: async () => ({ results: [], errors: [{ error: 'bot_blocked' }] }) });
+  assert.equal(blocked.status, 'blocked');
+
+  const missing = await run({ ok: true, status: 200, json: async () => ({ results: [], errors: [{ error: 'page_not_found', status: 404 }] }) });
+  assert.equal(missing.status, 'error');
+
+  const denied = await run({
+    ok: false,
+    status: 401,
+    json: async () => ({ error: { code: 'INVALID_API_KEY', message: 'Invalid or expired API key' } }),
+  });
+  assert.equal(denied.error, 'Invalid or expired API key');
 });
